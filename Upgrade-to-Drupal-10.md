@@ -1,7 +1,7 @@
 ## Phase 1
 **Development environment** 
 
-- simplify and automate local development environment
+- simplify and automate local development environment [#343](https://github.com/PECE-project/drupal-pece/issues/343)
 - develop installable-from-source Drupal 10 version of PECE distribution.
 - create and host online test environment
 
