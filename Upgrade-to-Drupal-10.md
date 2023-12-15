@@ -16,5 +16,4 @@
 **Migration**
 
 - review existing migration effort (to Drupal 9).
-- upgrade existing migrations and develop new migrations
-- sufficient to bring data from worldpece.org to Drupal 10.
+- upgrade existing migrations and develop new migrations sufficient to bring data from worldpece.org to Drupal 10.
