@@ -25,15 +25,10 @@
 
 **Permissions**
 - Replace node access control functionality for Drupal 10
+- Replace group administration functionality for Drupal 10
 
 **Site navigation**
 - Improve discoverability of annotations [#377](https://github.com/PECE-project/drupal-pece/issues/377)
 - Improve discoverability of one's own content
 - Re-implement Dashboard for Drupal 10
-
-**Media hosting**
-- Add capability for PECE instances to upload large files to a dedicated server
-
-**Theme**
-- refine theme, especially to account for changes to site navigation
 
